@@ -182,7 +182,7 @@
         translations: {
           en: {
             consentModal: {
-              title: 'Hello developer, it’s cookie time!',
+              title: 'It’s cookie time!',
               description: 'We use cookies to improve your experience. Analytics is optional, and Google Analytics only loads if you accept analytics cookies.',
               acceptAllBtn: 'Accept all',
               acceptNecessaryBtn: 'Reject all',
