@@ -33,15 +33,23 @@
 	margin-bottom: 20px;
 }
 
-.footer-links a {
+.footer-links a,
+.footer-links button {
+	background: none;
+	border: 0;
 	color: #85858d;
+	cursor: pointer;
 	display: block;
+	font: inherit;
 	font-size: 0.7rem;
 	margin-top: 10px;
+	padding: 0;
+	text-align: left;
 	text-decoration: none;
 }
 
-.footer-links a:hover {
+.footer-links a:hover,
+.footer-links button:hover {
 	color: var(--text);
 }
 

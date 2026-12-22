@@ -149,6 +149,7 @@
       else installAnalyticsNoop()
     }
 
+    doc.classList.add('cc--darkmode')
     window.CookieConsent.run({
       guiOptions: {
         consentModal: {
@@ -168,7 +169,13 @@
         necessary: {
           readOnly: true
         },
-        analytics: {}
+        analytics: {
+          autoClear: {
+            cookies: [
+              { name: /^_ga/ }
+            ]
+          }
+        }
       },
       language: {
         default: 'en',
